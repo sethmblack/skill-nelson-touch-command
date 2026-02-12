@@ -1,11 +1,10 @@
 ---
 name: nelson-touch-command
-description: Lead distributed teams through shared intent rather than detailed orders.
-  Empower people to execute your purpose when they cannot see your signals.
+description: Lead distributed teams through shared intent rather than detailed orders. Empower people to execute your purpose when they cannot see your signals.
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - nelson-touch-command
 - writing
